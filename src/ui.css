@@ -15,7 +15,7 @@ footer{position:sticky;bottom:0;padding:14px 0 calc(env(safe-area-inset-bottom,0
 .o.f,.ok>.row .o{background:#f4f2ee;border-color:#f4f2ee}
 .night{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;text-align:center}
 .night h1{font-size:34px}.night p{color:#a3a09a;margin-bottom:14px}
-.sun{width:min(64vw,250px);aspect-ratio:1;border-radius:50%;background:#f4f2ee;color:#000;font-size:25px;font-weight:650;text-align:center}
+.sun{width:min(64vw,250px);aspect-ratio:1;border-radius:50%;background:#3ddc71;color:#000;font-size:25px;font-weight:650;text-align:center}
 section{border-bottom:1px solid #1e1d1b}
 .row{display:flex;align-items:center;gap:14px;width:100%;min-height:66px}
 .nm{flex:1;display:flex;flex-direction:column}.nm b{font-weight:600;font-size:18px}.nm i{color:#a3a09a;font-size:15px}
